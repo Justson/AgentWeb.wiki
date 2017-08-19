@@ -16,7 +16,7 @@
             >
 
         </com.just.library.BaseIndicatorView>
-    </FrameLayout>
+</FrameLayout>
 ```
 
 ```
@@ -29,4 +29,4 @@ AgentWeb.with(this)//传入Activity
                 .ready()
                 .go("http://www.jd.com");
 ```
-`setAgentWebParent ` 实质是传入了 上面 `FrameLayout` 的父控件  。
+`setAgentWebParent` 实质是传入了 上面 `FrameLayout` 的父控件  。
