@@ -1,1 +1,22 @@
-Welcome to the AgentWeb wiki!
+### AgentWeb 介绍
+是一个轻量级而且功能强大的 Web 库 , 大小只有 200K 。
+
+### AgentWeb 功能
+
+1. 支持进度条以及自定义进度条
+2. 支持文件下载
+3. 支持文件下载断点续传
+4. 支持下载通知形式提示进度
+5. 简化 Javascript 通信 
+6. 支持 Android 4.4 Kitkat 以及其他版本文件上传
+7. 支持注入 Cookies
+8. 加强 Web 安全
+9. 支持全屏播放视频
+10. 兼容低版本 Js 安全通信
+11. 更省电 。
+12. 支持调起微信支付
+13. 支持调起支付宝（请参照sample）
+14. 默认支持定位
+15. 支持传入 WebLayout（下拉回弹效果）
+16. 支持自定义 WebView 
+17. 支持 JsBridge
